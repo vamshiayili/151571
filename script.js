@@ -1,6 +1,6 @@
 
 // TARGET DATE: November 30, 2026 - 10:00 AM IST
-const targetDate = new Date("2026-11-29T22:20:00+05:30").getTime();
+const targetDate = new Date("2026-11-30T22:10:00+05:30").getTime();
 
 let countdown;
 
