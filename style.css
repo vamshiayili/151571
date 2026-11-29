@@ -1,0 +1,374 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(135deg, #4b164c, #b83280, #ff758c);
+    overflow-x: hidden;
+}
+
+#heartsContainer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 650px;
+    padding: 35px 25px;
+    border: 1px solid rgba(255,255,255,0.35);
+    border-radius: 25px;
+    background: rgba(255,255,255,0.13);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+.top-heart {
+    font-size: 55px;
+    animation: heartbeat 1.2s infinite;
+}
+
+h1 {
+    margin: 15px 0;
+    font-size: 35px;
+}
+
+h2 {
+    margin: 20px 0 12px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #ffe4f0;
+}
+
+.divider {
+    margin: 25px 0;
+    font-size: 24px;
+}
+
+.countdown-text {
+    margin: 15px 0 20px;
+    color: #ffe4f0;
+}
+
+#timer {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.time-box {
+    width: 100px;
+    padding: 15px 8px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.time-box span {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.time-box small {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.status {
+    margin: 15px 0;
+    color: #ffe4f0;
+    font-weight: bold;
+}
+
+/* GIFT SECTION */
+
+#giftSection {
+    margin-top: 35px;
+}
+
+.gift-heading {
+    color: #fff0f6;
+}
+
+.gift-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 45px auto 30px;
+    cursor: pointer;
+}
+
+.gift {
+    position: relative;
+    width: 160px;
+    height: 150px;
+    animation: giftBounce 1.5s infinite;
+    filter: drop-shadow(0 0 18px pink);
+}
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    width: 160px;
+    height: 100px;
+    background: linear-gradient(135deg, #ff1493, #ff69b4);
+    border-radius: 8px;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 35px;
+    left: -10px;
+    width: 180px;
+    height: 35px;
+    background: #ffc0cb;
+    border-radius: 8px;
+    z-index: 3;
+}
+
+.gift-ribbon {
+    position: absolute;
+    top: 35px;
+    left: 65px;
+    width: 30px;
+    height: 115px;
+    background: #fff;
+    z-index: 4;
+}
+
+.gift-bow {
+    position: absolute;
+    top: -15px;
+    left: 48px;
+    font-size: 65px;
+    z-index: 5;
+}
+
+#giftStatus {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.gift-hint {
+    margin-top: 12px;
+    color: #ffe4f0;
+}
+
+/* SURPRISE MESSAGE */
+
+#surpriseMessage {
+    margin-top: 35px;
+    padding: 25px 15px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.13);
+    animation: fadeIn 1.5s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.big-heart {
+    font-size: 65px;
+    animation: heartbeat 1.2s infinite;
+}
+
+.love-message {
+    margin: 25px 0;
+    line-height: 1.9;
+    font-size: 17px;
+    white-space: pre-line;
+    color: #fff0f6;
+}
+
+.question {
+    margin: 20px 0;
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 30px 0;
+    min-height: 100px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+#noBtn {
+    position: relative;
+    z-index: 5;
+    transition: transform 0.2s ease;
+}
+
+
+
+button {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+#yesBtn {
+    color: white;
+    background: #ff1493;
+    box-shadow: 0 5px 15px rgba(255,20,147,0.4);
+}
+
+#noBtn {
+    color: #b83280;
+    background: white;
+}
+
+#answer {
+    margin-top: 25px;
+    line-height: 1.8;
+    color: #fff0f6;
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 14px;
+    color: #ffe4f0;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: absolute;
+    bottom: -40px;
+    animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) rotate(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* CONFETTI */
+
+.confetti {
+    position: fixed;
+    top: -30px;
+    z-index: 10;
+    pointer-events: none;
+    animation: confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+/* ANIMATIONS */
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes giftBounce {
+    0%, 100% {
+        transform: translateY(0) rotate(0);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(3deg);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .time-box {
+        width: 75px;
+        padding: 12px 5px;
+    }
+
+    .time-box span {
+        font-size: 25px;
+    }
+
+    .love-message {
+        font-size: 15px;
+    }
+
+    .question {
+        font-size: 17px;
+    }
+}

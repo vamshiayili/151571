@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Ananya ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="heartsContainer"></div>
+
+    <main class="container">
+
+        <div class="top-heart">💗</div>
+
+        <h1>Hey Ananya! ❤️</h1>
+        <p class="subtitle">I have something special for you...</p>
+
+        <div class="divider">✨ 💕 ✨</div>
+
+        <h2>Your Surprise Is Waiting! 🎁</h2>
+        <p class="countdown-text">
+            Every second brings us closer to a little happiness.
+        </p>
+
+        <!-- COUNTDOWN -->
+        <div id="timer">
+            <div class="time-box">
+                <span id="days">00</span>
+                <small>Days</small>
+            </div>
+
+            <div class="time-box">
+                <span id="hours">00</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <small>Seconds</small>
+            </div>
+        </div>
+
+        <p id="timerStatus" class="status">
+            Your surprise is getting ready... ❤️
+        </p>
+
+        <!-- GIFT BOX -->
+        <section id="giftSection">
+
+            <h2 class="gift-heading">A Little Gift For You! 🎀</h2>
+
+            <div class="gift-wrapper" onclick="openGift()">
+                <div class="gift">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body"></div>
+                    <div class="gift-ribbon"></div>
+                    <div class="gift-bow">🎀</div>
+                </div>
+            </div>
+
+            <p id="giftStatus">
+                Your gift is locked until the countdown ends! 🔒
+            </p>
+
+            <p class="gift-hint">Made with love, just for you ❤️</p>
+
+        </section>
+
+        <!-- SURPRISE MESSAGE -->
+        <section id="surpriseMessage" class="hidden">
+
+            <div class="big-heart">❤️</div>
+
+            <h1>Welcome Nanna ❤️</h1>
+
+            <p class="love-message">
+                You are my best  nanna Nuvvu happy ga unte naaku chaala happy.  👸  (Nv na bujji bangram ani ra nanna ❤️).
+
+                Your smile makes my day brighter.
+                Your presence makes ordinary moments special.
+
+                I may not always express my feelings perfectly,
+                but I want you to know that you mean so much to me.
+
+                Thank you for coming into my life.
+
+                I wish to create countless beautiful memories
+                with you.
+
+                Keep smiling, my favourite person! ❤️
+            </p>
+
+            <div class="divider">🌸 💖 🌸</div>
+
+            <h2>One Little Question For You... 💍</h2>
+
+            <p class="question">
+                Will You Marry me ❤️
+                If Yes Click the Yes ! 
+                Nv No Ni Click cheyavu Nak Thelusu Okasari Try Cheyi
+
+            </p>
+
+            <div class="buttons">
+                <button id="yesBtn" onclick="sayYes()">YES ❤️</button>
+                <button id="noBtn">NO 😜</button>
+            </div>
+
+            <h2 id="answer"></h2>
+
+        </section>
+
+        <p class="footer">
+            Made with endless love, just for you ❤️
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
